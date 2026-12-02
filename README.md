@@ -9,7 +9,7 @@ memutus sinar gerbang pertama, ESP32 mulai menghitung; begitu sinar
 gerbang kedua terputus, timer berhenti dan LCD menampilkan waktu sampai
 seperseratus detik plus kecepatan rata-rata dalam meter per detik.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/CPwYRoZC6ro
 
 ## Angka yang dipakai alat ini
 
